@@ -1,0 +1,10 @@
+CARA PASANG DI GITHUB PAGES
+1. Ekstrak zip. Semua file tanpa folder.
+2. Buat repository baru di github.com, pilih "Add file" > "Upload files".
+   Seret semua file (kurang dari 100) lalu klik "Commit changes".
+3. Settings > Pages > Source: "Deploy from a branch" > main > /(root) > Save.
+4. Tunggu 1-3 menit, buka https://NAMAUSER.github.io/NAMAREPO/
+
+PASANG DI HP
+- Android (Chrome): tombol "Pasang Aplikasi" atau menu > Instal aplikasi.
+- iPhone (Safari): Bagikan > Tambah ke Layar Utama.

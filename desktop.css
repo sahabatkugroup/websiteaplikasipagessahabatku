@@ -3,6 +3,8 @@
 #pwa-pasang .p{background:#0066FF;color:#fff}#pwa-pasang .x{background:transparent;color:#475569}
 /* Khusus PC / laptop. Tampilan HP tidak berubah. */
 @media (min-width:1024px) and (hover:hover) and (pointer:fine){
+ .zn-bar{max-width:520px;margin:0 auto;bottom:20px!important}
+ .zn-ov{align-items:center!important}.zn-sh{border-radius:24px!important}
  .sd-nav{top:0;right:auto!important;width:220px;padding:24px 10px!important;border-top:0!important;border-right:1px solid var(--sd-line)!important}
  .sd-nav-in{display:flex!important;flex-direction:column;gap:8px;max-width:none}
  .sd-nav-i{flex:0 0 auto;min-height:64px}
